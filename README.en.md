@@ -1,6 +1,6 @@
-# NEXON Open API Game Trade Data Collection & Analysis
-
 🌐 [한국어](README.md) | **English**
+
+# NEXON Open API Game Trade Data Collection & Analysis
 
 This project automatically collects game trade data from the NEXON Open API and analyzes the collected data.
 
