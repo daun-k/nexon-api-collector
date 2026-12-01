@@ -1,6 +1,6 @@
-# NEXON Open API 게임 거래 데이터 수집·분석
-
 🌐 **한국어** | [English](README.en.md)
+
+# NEXON Open API 게임 거래 데이터 수집·분석
 
 넥슨 오픈 API로 게임 거래 데이터를 자동 수집하고, 수집한 데이터를 분석하는 프로젝트입니다.
 
