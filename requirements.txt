@@ -14,3 +14,6 @@ pyarrow==25.0.1
 # GitHub Actions에서 노트북 실행
 nbconvert
 ipykernel==7.3.0
+
+# GCS 업로드
+google-cloud-storage==3.18.2
