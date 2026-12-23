@@ -4,7 +4,7 @@
 
 This project automatically collects game trade data from the NEXON Open API and analyzes the collected data.
 
-- Collection pipeline: [notebooks/01_collection](notebooks/01_collection/README.en.md)
+- Collection pipeline: [notebooks/01_collection](notebooks/01_collection/README_collection.en.md)
 - Analysis: notebooks/02_analysis (planned)
 
 ## Repository Structure
@@ -19,8 +19,8 @@ nexon-api-collector/
 │   ├── 01_collection/
 │   │   ├── mabinogi_collect.ipynb          # Mabinogi collection, loading, deduplication
 │   │   ├── mabinogi_heroes_collect.ipynb   # Mabinogi Heroes collection, loading, deduplication
-│   │   ├── README.md                       # Collection pipeline (Korean)
-│   │   └── README.en.md                    # Collection pipeline (English)
+│   │   ├── README_collection.md            # Collection pipeline (Korean)
+│   │   └── README_collection.en.md         # Collection pipeline (English)
 │   └── 02_analysis/                 # Analysis of collected data (planned)
 ├── requirements.txt
 ├── .gitignore
